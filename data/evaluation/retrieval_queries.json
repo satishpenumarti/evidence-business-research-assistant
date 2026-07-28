@@ -1,0 +1,74 @@
+[
+  {
+    "query_id": "q01",
+    "query": "What were the main drivers of Microsoft revenue growth?",
+    "relevant_chunk_ids": [ "Microsoft_Annual_Report_2023_page_32_chunk_1",
+  "Microsoft_Annual_Report_2024_page_31_chunk_3",
+  "Microsoft_Annual_Report_2025_page_24_chunk_3"]
+  },
+  {
+  "query_id": "q02",
+  "query": "What factors drove Azure revenue growth?",
+  "relevant_chunk_ids": [
+    "Microsoft_Annual_Report_2023_page_33_chunk_2",
+  "Microsoft_Annual_Report_2024_page_33_chunk_1",
+  "Microsoft_Annual_Report_2025_page_26_chunk_1"
+   ]
+  },
+  {
+    "query_id": "q03",
+    "query": "How did Microsoft 365 Commercial contribute to revenue growth?",
+    "relevant_chunk_ids": ["Microsoft_Annual_Report_2023_page_32_chunk_4",
+  "Microsoft_Annual_Report_2024_page_32_chunk_2",
+  "Microsoft_Annual_Report_2025_page_25_chunk_2"]
+  },
+  {
+    "query_id": "q04",
+    "query": "What factors affected Microsoft's gross margin?",
+    "relevant_chunk_ids": [ "Microsoft_Annual_Report_2023_page_32_chunk_1",
+  "Microsoft_Annual_Report_2024_page_32_chunk_1",
+  "Microsoft_Annual_Report_2025_page_25_chunk_1"]
+  },
+  {
+    "query_id": "q05",
+    "query": "How did the Activision Blizzard acquisition affect Microsoft's gaming revenue?",
+    "relevant_chunk_ids": ["Microsoft_Annual_Report_2024_page_27_chunk_3",
+  "Microsoft_Annual_Report_2024_page_33_chunk_2",
+  "Microsoft_Annual_Report_2025_page_26_chunk_3"]
+  },
+  {
+    "query_id": "q06",
+    "query": "What were the main drivers of Intelligent Cloud revenue?",
+    "relevant_chunk_ids": ["Microsoft_Annual_Report_2023_page_33_chunk_2",
+    "Microsoft_Annual_Report_2024_page_33_chunk_1",
+    "Microsoft_Annual_Report_2025_page_26_chunk_1"]
+  },
+  {
+    "query_id": "q07",
+    "query": "What caused changes in Windows revenue?",
+    "relevant_chunk_ids": [ "Microsoft_Annual_Report_2023_page_33_chunk_3",
+    "Microsoft_Annual_Report_2024_page_33_chunk_2",
+    "Microsoft_Annual_Report_2025_page_26_chunk_2"]
+  },
+  {
+    "query_id": "q08",
+    "query": "How did LinkedIn perform across the annual reports?",
+    "relevant_chunk_ids": [ "Microsoft_Annual_Report_2023_page_33_chunk_1",
+    "Microsoft_Annual_Report_2024_page_32_chunk_3",
+    "Microsoft_Annual_Report_2025_page_26_chunk_1"]
+  },
+  {
+    "query_id": "q09",
+    "query": "What risks did Microsoft identify related to artificial intelligence?",
+    "relevant_chunk_ids": ["Microsoft_Annual_Report_2023_page_7_chunk_1",
+    "Microsoft_Annual_Report_2024_page_7_chunk_2",
+    "Microsoft_Annual_Report_2025_page_5_chunk_1"]
+  },
+  {
+    "query_id": "q10",
+    "query": "How did foreign exchange rates affect Microsoft's reported results?",
+    "relevant_chunk_ids": ["Microsoft_Annual_Report_2023_page_32_chunk_2",
+    "Microsoft_Annual_Report_2024_page_28_chunk_3",
+    "Microsoft_Annual_Report_2025_page_22_chunk_3"]
+  }
+]

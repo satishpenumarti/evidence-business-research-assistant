@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="720" viewBox="0 0 1000 720">
+  <style>
+    .box { fill: #f7f9fc; stroke: #2f3b52; stroke-width: 2; rx: 12; }
+    .title { font: bold 22px Arial, sans-serif; fill: #1f2937; }
+    .text { font: 18px Arial, sans-serif; fill: #1f2937; }
+    .small { font: 15px Arial, sans-serif; fill: #4b5563; }
+    .arrow { stroke: #2f3b52; stroke-width: 2.5; marker-end: url(#arrowhead); }
+  </style>
+
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7"
+            refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#2f3b52"/>
+    </marker>
+  </defs>
+
+  <text x="500" y="38" text-anchor="middle" class="title">
+    Evidence-Based Business Research Assistant
+  </text>
+
+  <rect x="325" y="65" width="350" height="70" class="box"/>
+  <text x="500" y="95" text-anchor="middle" class="text">Microsoft Annual Reports</text>
+  <text x="500" y="120" text-anchor="middle" class="small">FY 2023, 2024 and 2025 PDFs</text>
+
+  <line x1="500" y1="135" x2="500" y2="175" class="arrow"/>
+
+  <rect x="325" y="175" width="350" height="70" class="box"/>
+  <text x="500" y="218" text-anchor="middle" class="text">PDF Text Extraction and Cleaning</text>
+
+  <line x1="500" y1="245" x2="500" y2="285" class="arrow"/>
+
+  <rect x="325" y="285" width="350" height="85" class="box"/>
+  <text x="500" y="320" text-anchor="middle" class="text">Character-Based Chunking</text>
+  <text x="500" y="348" text-anchor="middle" class="small">
+    1,200 characters · 200 overlap · 846 chunks
+  </text>
+
+  <line x1="500" y1="370" x2="500" y2="405" class="arrow"/>
+  <line x1="500" y1="405" x2="280" y2="405" class="arrow"/>
+  <line x1="500" y1="405" x2="720" y2="405" class="arrow"/>
+  <line x1="280" y1="405" x2="280" y2="435" class="arrow"/>
+  <line x1="720" y1="405" x2="720" y2="435" class="arrow"/>
+
+  <rect x="110" y="435" width="340" height="95" class="box"/>
+  <text x="280" y="472" text-anchor="middle" class="text">Keyword Retrieval</text>
+  <text x="280" y="500" text-anchor="middle" class="small">Lexical token matching</text>
+
+  <rect x="550" y="435" width="340" height="95" class="box"/>
+  <text x="720" y="472" text-anchor="middle" class="text">Semantic Retrieval</text>
+  <text x="720" y="500" text-anchor="middle" class="small">all-MiniLM-L6-v2 embeddings</text>
+
+  <line x1="280" y1="530" x2="280" y2="565" class="arrow"/>
+  <line x1="720" y1="530" x2="720" y2="565" class="arrow"/>
+  <line x1="280" y1="565" x2="500" y2="565" class="arrow"/>
+  <line x1="720" y1="565" x2="500" y2="565" class="arrow"/>
+  <line x1="500" y1="565" x2="500" y2="590" class="arrow"/>
+
+  <rect x="260" y="590" width="480" height="95" class="box"/>
+  <text x="500" y="625" text-anchor="middle" class="text">
+    Top-5 Evidence and Retrieval Evaluation
+  </text>
+  <text x="500" y="653" text-anchor="middle" class="small">
+    Hit Rate@5 · Recall@5 · MRR@5
+  </text>
+  <text x="500" y="676" text-anchor="middle" class="small">
+    Document, page and chunk traceability
+  </text>
+</svg>

@@ -1,0 +1,57 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test and coverage files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+~$*
+*.bak
+
+# Hugging Face and model caches
+.cache/
+huggingface/
+models/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Raw PDF documents
+data/raw/
+*.pdf
+# Internal project handoff documents
+*Handoff*.docx
